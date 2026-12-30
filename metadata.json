@@ -1,0 +1,6 @@
+{
+  "name": "TRAVELMATE AI",
+  "description": "An intelligent full-stack AI travel planning web application powered by Google Gemini AI with personalized itineraries, interactive route maps, live weather, multilingual support, budget charts, and saved trips.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
